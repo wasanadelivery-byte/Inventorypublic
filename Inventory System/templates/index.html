@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Online Barcode Inventory</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="body">
+    <div class="cover">
+        <div class="item">
+            <div>
+                <h2 class="title">Scan Item</h2>
+                <form method="post">
+                    <input type="text" name="barcode" placeholder="Scan barcode" autofocus required class="barcode"><br><br>
+                    <input type="text" name="name" placeholder="Enter item name (if new)"
+                        style="display: none;"><br><br>
+                    <label class="inout"><input type="radio" name="action" value="In" checked> IN</label>
+                    <label class="inout"><input type="radio" name="action" value="Out"> OUT</label><br><br>
+                    <button type="submit" class="subbutton">Submit</button>
+                </form>
+                <p style="color:green;">{{ message }}</p>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
